@@ -1,14 +1,13 @@
-
 # Order Management System – Aplicación de SOLID
 
 ## 1. Información del equipo
 
 - Grupo:
 - Integrantes:
-  - 
-  - 
-  - 
-  - 
+  -
+  -
+  -
+  -
 
 ## 2. Objetivo
 
@@ -18,24 +17,24 @@ comportamiento funcional.
 
 ## 3. Aplicación de los principios SOLID
 
-| Principio | Violación identificada | Solución implementada | Beneficio obtenido |
-|-----------|------------------------|-----------------------|--------------------|
-| SRP       |                        |                       |                    |
-| OCP       |                        |                       |                    |
-| LSP       |                        |                       |                    |
-| ISP       |                        |                       |                    |
-| DIP       |                        |                       |                    |
+| Principio | Violación identificada                                    | Solución implementada                               | Beneficio obtenido                                                  |
+| --------- | --------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------------- |
+| SRP       | OrderService contiene la lógica de generación de facturas | Se trasladó esta responsabilidad a InvoiceGenerator | El formato de las facturas puede cambiar sin modificar OrderService |
+| OCP       |                                                           |                                                     |                                                                     |
+| LSP       |                                                           |                                                     |                                                                     |
+| ISP       |                                                           |                                                     |                                                                     |
+| DIP       |                                                           |                                                     |                                                                     |
 
 ## 4. Verificación funcional
 
-| Comprobación | Resultado (PASS / FAIL) |
-|--------------|-------------------------|
-| Compilación y ejecución | |
-| Ocho pruebas de regresión originales | |
-| Descuento VIP del 20 % | |
-| Pago inmediato y diferido | |
-| Generación de facturas y notificaciones | |
-| Funcionamiento con un repositorio alternativo | |
+| Comprobación                                  | Resultado (PASS / FAIL) |
+| --------------------------------------------- | ----------------------- |
+| Compilación y ejecución                       |                         |
+| Ocho pruebas de regresión originales          |                         |
+| Descuento VIP del 20 %                        |                         |
+| Pago inmediato y diferido                     |                         |
+| Generación de facturas y notificaciones       |                         |
+| Funcionamiento con un repositorio alternativo |                         |
 
 ## 5. Conclusión grupal
 
